@@ -12,23 +12,26 @@ const INGREDIENTS: Ingredient[] = [
   { amount: "15 g (2 tbsp)", item: "whole coffee beans, cracked under a jar" },
   { amount: "10 ml (2 tsp)", item: "vanilla extract" },
   { amount: "4", item: "green cardamom pods, cracked" },
-  { amount: "1", item: "5 x 2 cm orange peel strip, no pith" },
+  { amount: "5 x 2 cm", item: "strip of orange peel, pith removed" },
 ];
 
+// Whole cracked beans, not grounds: they release slowly and never turn burnt-bitter,
+// so coffee and vanilla stay level for the full 3 hours.
 const STEPS: string[] = [
-  "Bring the water to a bare simmer (small bubbles) in a small saucepan.",
-  "Add beans, cardamom and peel; after 5 min stir the vanilla into the water.",
-  "Keep on lowest heat, uncovered; add 125 ml hot water every 30 min. Lasts 3 h.",
-  "Balance: coffee too sharp? add 1 tsp vanilla. Too sweet? add 5 beans.",
+  "In a small saucepan bring the water to a bare simmer (about 90 C, tiny bubbles).",
+  "Add beans, cardamom and peel. After 5 min stir the vanilla into the water.",
+  "Hold on lowest heat, uncovered, 3 h; add 125 ml hot water every 30 min (6 top-ups).",
+  "Balance check at 30 min: coffee too sharp, add 1 tsp vanilla; too sweet, add 5 beans.",
 ];
 
 const SCENT =
-  "Espresso crema first, then warm vanilla custard, lifted by cool cardamom and a thin thread of orange.";
+  "Fresh espresso crema first, then warm vanilla custard, lifted by cool cardamom and a thin bright thread of orange.";
 
-const SAFETY = "Never leave it unattended or let it boil dry. Room scent only, not for skin.";
+const SAFETY =
+  "Vanilla goes into water, never a dry hot pan. Never leave it unattended or boiling dry. Room only, not for skin.";
 
 const text = [
-  "Vanilla-Coffee Simmer Pot",
+  "Cafe Creme Simmer Pot (room scent)",
   ...INGREDIENTS.map((i) => `- ${i.amount} ${i.item}`),
   ...STEPS.map((s, n) => `${n + 1}. ${s}`),
   `Scent: ${SCENT}`,
