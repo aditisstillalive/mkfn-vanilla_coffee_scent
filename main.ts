@@ -9,7 +9,7 @@ type Ingredient = { amount: string; item: string };
 
 const INGREDIENTS: Ingredient[] = [
   { amount: "750 ml", item: "water" },
-  { amount: "15 g (2 tbsp)", item: "whole coffee beans, cracked under a jar" },
+  { amount: "15 g (about 3 tbsp)", item: "whole coffee beans, cracked under a jar" },
   { amount: "10 ml (2 tsp)", item: "vanilla extract" },
   { amount: "4", item: "green cardamom pods, cracked" },
   { amount: "5 x 2 cm", item: "strip of orange peel, pith removed" },
@@ -20,7 +20,7 @@ const INGREDIENTS: Ingredient[] = [
 const STEPS: string[] = [
   "In a small saucepan bring the water to a bare simmer (about 90 C, tiny bubbles).",
   "Add beans, cardamom and peel. After 5 min stir the vanilla into the water.",
-  "Hold on lowest heat, uncovered, 3 h; add 125 ml hot water every 30 min (6 top-ups).",
+  "Hold on lowest heat, uncovered, 3 h; add 125 ml hot water every 30 min (5 top-ups).",
   "Balance check at 30 min: coffee too sharp, add 1 tsp vanilla; too sweet, add 5 beans.",
 ];
 
@@ -28,7 +28,7 @@ const SCENT =
   "Fresh espresso crema first, then warm vanilla custard, lifted by cool cardamom and a thin bright thread of orange.";
 
 const SAFETY =
-  "Vanilla goes into water, never a dry hot pan. Never leave it unattended or boiling dry. Room only, not for skin.";
+  "Never leave it unattended or let it boil dry. Room scent only, not for skin.";
 
 const text = [
   "Cafe Creme Simmer Pot (room scent)",
